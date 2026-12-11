@@ -63,10 +63,6 @@
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&count_private=true&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="GitHub Stats & Commits"/>
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&bg_color=000000&title_color=00ff41&text_color=b3ffb3&border_color=00ff41" alt="Top Languages"/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=somdeepgorai606-creator&background=000000&border=00FF41&stroke=003B00&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=B3FFB3&dates=008F11" alt="GitHub Commit Streak"/>
-
 <br/><br/>
 
 <img src="https://ghchart.rshah.org/00ff41/somdeepgorai606-creator" width="100%" alt="GitHub Commit Heatmap"/>
