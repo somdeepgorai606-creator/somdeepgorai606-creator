@@ -13,7 +13,7 @@
   </circle>
   <text x="58" y="69" class="mono" font-size="12" font-weight="700" fill="#00FF41">[01]</text>
   <text x="102" y="69" class="mono" font-size="13" font-weight="700" fill="#E0FFE0">MASTERING DSA &amp; CORE ALGORITHMS</text>
-  <text x="530" y="69" class="mono" font-size="11" fill="#88E688">JAVA · PYTHON · C</text>
+  <text x="530" y="69" class="mono" font-size="11" fill="#88E688">C · PYTHON</text>
   <rect x="772" y="55" width="92" height="20" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.6"/>
   <text x="818" y="69" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#00FF41">ACTIVE</text>
   <rect x="22" y="92" width="856" height="34" rx="6" fill="#041104" stroke="#00FF41" stroke-opacity="0.32"/>

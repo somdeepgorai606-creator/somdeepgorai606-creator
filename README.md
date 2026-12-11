@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=720&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%40+BCREC'29+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+Python+%7C+Java+%7C+C+%7C+TypeScript+%7C+JavaScript+%7C+DSA;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=720&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%40+BCREC'29+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+C+%7C+Python+%7C+SQL+%7C+MySQL+%7C+HTML+%7C+Git+%7C+GitHub;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
 
 <br/>
 
@@ -41,25 +41,17 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,c,ts,js,html,css,mysql,git,github,vscode&theme=dark" alt="Languages and Tools"/>
+<img src="https://skillicons.dev/icons?i=c,python,mysql,html,git,github&theme=dark" alt="Languages and Tools"/>
 
 <br/><br/>
 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00FF41)
 ![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00FF41)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
+![SQL](https://custom-icon-badges.demolab.com/badge/SQL-000000?style=for-the-badge&logo=database&logoColor=00FF41)
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
-
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=00FF41)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00FF41)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=00FF41)
+![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)
-![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-000000?style=for-the-badge&logo=vsc&logoColor=00FF41)
 
 <br/><br/>
 
