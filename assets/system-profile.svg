@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="100%" height="340">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#030903"/>
+      <stop offset="100%" stop-color="#010401"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="leftCardClip">
+      <rect x="24" y="60" width="248" height="254" rx="8"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .key { font-size: 13px; font-weight: 700; fill: #00FF41; }
+    .sep { font-size: 13px; fill: #008F11; }
+    .val { font-size: 13px; }
+    .rain { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #00FF41; animation: fall linear infinite; }
+    @keyframes fall {
+      0% { transform: translateY(-20px); opacity: 0; }
+      20% { opacity: 0.45; }
+      100% { transform: translateY(340px); opacity: 0; }
+    }
+    .rowFade { animation: rowPulse 3.6s ease-in-out infinite; }
+    @keyframes rowPulse {
+      0%, 100% { opacity: 0.82; }
+      50% { opacity: 1; }
+    }
+    .orbit {
+      transform-origin: 148px 187px;
+      animation: spin 10s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .orbitRev {
+      transform-origin: 148px 187px;
+      animation: spinRev 7s linear infinite;
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .scanBox { animation: scanY 3.6s ease-in-out infinite; }
+    @keyframes scanY {
+      0% { transform: translateY(55px); }
+      100% { transform: translateY(290px); }
+    }
+    .cursor { fill: #00FF41; animation: blink 1s step-end infinite; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .dotPulse { animation: pulse 2s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <rect x="2" y="2" width="896" height="336" rx="12" fill="url(#termBg)" stroke="#00FF41" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="36" rx="12" fill="#071607"/>
+  <rect x="2" y="26" width="896" height="12" fill="#071607"/>
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#00FF41" stroke-opacity="0.35"/>
+
+  <circle cx="24" cy="20" r="5.5" fill="#FF5F56"/>
+  <circle cx="42" cy="20" r="5.5" fill="#FFBD2E"/>
+  <circle cx="60" cy="20" r="5.5" fill="#00FF41"/>
+  <text x="450" y="24" text-anchor="middle" class="mono" font-size="12" fill="#88FF88">root@somdeep:~ — neofetch --matrix</text>
+  <circle class="dotPulse" cx="842" cy="20" r="4" fill="#00FF41"/>
+  <text x="852" y="24" class="mono" font-size="11" fill="#00FF41">LIVE</text>
+
+  <g clip-path="url(#leftCardClip)">
+    <rect x="24" y="60" width="248" height="254" rx="8" fill="#020B02"/>
+    <text x="17" y="-160" class="rain" opacity="0.45" style="animation-duration:5.87s;animation-delay:-4.6s;"><tspan x="17" dy="16">ハ</tspan><tspan x="17" dy="16">ヘ</tspan><tspan x="17" dy="16">ツ</tspan><tspan x="17" dy="16">キ</tspan><tspan x="17" dy="16">ハ</tspan><tspan x="17" dy="16">ム</tspan><tspan x="17" dy="16">カ</tspan><tspan x="17" dy="16">ソ</tspan><tspan x="17" dy="16">チ</tspan><tspan x="17" dy="16">ユ</tspan></text>
+    <text x="41" y="-160" class="rain" opacity="0.28" style="animation-duration:6.25s;animation-delay:-5.44s;"><tspan x="41" dy="16">テ</tspan><tspan x="41" dy="16">サ</tspan><tspan x="41" dy="16">コ</tspan><tspan x="41" dy="16">ヤ</tspan><tspan x="41" dy="16">サ</tspan><tspan x="41" dy="16">ク</tspan><tspan x="41" dy="16">ン</tspan><tspan x="41" dy="16">ム</tspan><tspan x="41" dy="16">キ</tspan><tspan x="41" dy="16">セ</tspan></text>
+    <text x="73" y="-160" class="rain" opacity="0.2" style="animation-duration:3.69s;animation-delay:-5.74s;"><tspan x="73" dy="16">サ</tspan><tspan x="73" dy="16">ク</tspan><tspan x="73" dy="16">フ</tspan><tspan x="73" dy="16">タ</tspan><tspan x="73" dy="16">エ</tspan><tspan x="73" dy="16">セ</tspan><tspan x="73" dy="16">タ</tspan><tspan x="73" dy="16">ハ</tspan><tspan x="73" dy="16">ハ</tspan><tspan x="73" dy="16">セ</tspan></text>
+    <text x="96" y="-160" class="rain" opacity="0.29" style="animation-duration:5.84s;animation-delay:-2.4s;"><tspan x="96" dy="16">ツ</tspan><tspan x="96" dy="16">ア</tspan><tspan x="96" dy="16">ネ</tspan><tspan x="96" dy="16">ヲ</tspan><tspan x="96" dy="16">ヲ</tspan><tspan x="96" dy="16">ツ</tspan><tspan x="96" dy="16">ケ</tspan><tspan x="96" dy="16">ス</tspan><tspan x="96" dy="16">ス</tspan><tspan x="96" dy="16">モ</tspan></text>
+    <text x="123" y="-160" class="rain" opacity="0.52" style="animation-duration:5.82s;animation-delay:-4.71s;"><tspan x="123" dy="16">ラ</tspan><tspan x="123" dy="16">レ</tspan><tspan x="123" dy="16">シ</tspan><tspan x="123" dy="16">レ</tspan><tspan x="123" dy="16">チ</tspan><tspan x="123" dy="16">ヘ</tspan><tspan x="123" dy="16">ホ</tspan><tspan x="123" dy="16">メ</tspan><tspan x="123" dy="16">マ</tspan><tspan x="123" dy="16">ヒ</tspan></text>
+    <text x="154" y="-160" class="rain" opacity="0.52" style="animation-duration:3.23s;animation-delay:-5.41s;"><tspan x="154" dy="16">ア</tspan><tspan x="154" dy="16">ホ</tspan><tspan x="154" dy="16">ヌ</tspan><tspan x="154" dy="16">ン</tspan><tspan x="154" dy="16">カ</tspan><tspan x="154" dy="16">レ</tspan><tspan x="154" dy="16">マ</tspan><tspan x="154" dy="16">ト</tspan><tspan x="154" dy="16">ソ</tspan><tspan x="154" dy="16">0</tspan></text>
+    <text x="179" y="-160" class="rain" opacity="0.38" style="animation-duration:4.92s;animation-delay:-4.46s;"><tspan x="179" dy="16">ヨ</tspan><tspan x="179" dy="16">チ</tspan><tspan x="179" dy="16">ソ</tspan><tspan x="179" dy="16">ヌ</tspan><tspan x="179" dy="16">ヌ</tspan><tspan x="179" dy="16">ラ</tspan><tspan x="179" dy="16">ル</tspan><tspan x="179" dy="16">ニ</tspan><tspan x="179" dy="16">レ</tspan><tspan x="179" dy="16">モ</tspan></text>
+    <text x="211" y="-160" class="rain" opacity="0.51" style="animation-duration:6.92s;animation-delay:-5.49s;"><tspan x="211" dy="16">ハ</tspan><tspan x="211" dy="16">ノ</tspan><tspan x="211" dy="16">キ</tspan><tspan x="211" dy="16">ノ</tspan><tspan x="211" dy="16">ワ</tspan><tspan x="211" dy="16">ヒ</tspan><tspan x="211" dy="16">ノ</tspan><tspan x="211" dy="16">モ</tspan><tspan x="211" dy="16">ル</tspan><tspan x="211" dy="16">ハ</tspan></text>
+    <text x="231" y="-160" class="rain" opacity="0.42" style="animation-duration:4.45s;animation-delay:-0.91s;"><tspan x="231" dy="16">0</tspan><tspan x="231" dy="16">ネ</tspan><tspan x="231" dy="16">セ</tspan><tspan x="231" dy="16">ツ</tspan><tspan x="231" dy="16">テ</tspan><tspan x="231" dy="16">ク</tspan><tspan x="231" dy="16">ホ</tspan><tspan x="231" dy="16">エ</tspan><tspan x="231" dy="16">1</tspan><tspan x="231" dy="16">ロ</tspan></text>
+    <rect class="scanBox" x="24" y="0" width="248" height="26" fill="url(#beam)"/>
+  </g>
+  <rect x="24" y="60" width="248" height="254" rx="8" fill="none" stroke="#00FF41" stroke-opacity="0.5" stroke-width="1.2"/>
+
+  <circle class="orbit" cx="148" cy="187" r="76" fill="none" stroke="#00FF41" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="10 6"/>
+  <circle class="orbitRev" cx="148" cy="187" r="56" fill="none" stroke="#00FF41" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="6 8"/>
+  <circle cx="148" cy="187" r="36" fill="#031403" stroke="#00FF41" stroke-width="1.5"/>
+
+  <text x="148" y="88" text-anchor="middle" class="mono" font-size="11" fill="#00FF41" opacity="0.9">01001101 01000001 01010100</text>
+  <text x="148" y="183" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#00FF41">SYS:ON</text>
+  <text x="148" y="201" text-anchor="middle" class="mono" font-size="10" fill="#B3FFB3">ACCESS:OK</text>
+  <text x="148" y="295" text-anchor="middle" class="mono" font-size="11" fill="#00FF41" opacity="0.9">01000011 01001111 01000100</text>
+
+  <text x="305" y="72" class="mono" font-size="15" font-weight="800" fill="#00FF41">somdeep@matrix-node</text>
+  <line x1="305" y1="82" x2="862" y2="82" stroke="#00FF41" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+
+  <g class="rowFade" style="animation-delay:0.0s;"><text x="305" y="104" class="mono key">NAME</text><text x="415" y="104" class="mono sep">:</text><text x="432" y="104" class="mono val" fill="#D6FFD6">Somdeep Gorai (Deep)</text></g>
+  <g class="rowFade" style="animation-delay:0.15s;"><text x="305" y="128" class="mono key">HANDLE</text><text x="415" y="128" class="mono sep">:</text><text x="432" y="128" class="mono val" fill="#D6FFD6">@somdeepgorai606-creator</text></g>
+  <g class="rowFade" style="animation-delay:0.3s;"><text x="305" y="152" class="mono key">EDUCATION</text><text x="415" y="152" class="mono sep">:</text><text x="432" y="152" class="mono val" fill="#D6FFD6">B.Tech CSE — BCREC@29</text></g>
+  <g class="rowFade" style="animation-delay:0.45s;"><text x="305" y="176" class="mono key">LOCATION</text><text x="415" y="176" class="mono sep">:</text><text x="432" y="176" class="mono val" fill="#D6FFD6">Bankura, West Bengal, India</text></g>
+  <g class="rowFade" style="animation-delay:0.6s;"><text x="305" y="200" class="mono key">LANGUAGES</text><text x="415" y="200" class="mono sep">:</text><text x="432" y="200" class="mono val" fill="#D6FFD6">Python · Java · C · TS · JS · SQL</text></g>
+  <g class="rowFade" style="animation-delay:0.75s;"><text x="305" y="224" class="mono key">FOCUS</text><text x="415" y="224" class="mono sep">:</text><text x="432" y="224" class="mono val" fill="#D6FFD6">DSA · Data Science · AI/ML · RAG</text></g>
+  <g class="rowFade" style="animation-delay:0.9s;"><text x="305" y="248" class="mono key">GMAIL</text><text x="415" y="248" class="mono sep">:</text><text x="432" y="248" class="mono val" fill="#D6FFD6">somdeepgorai606@gmail.com</text></g>
+  <g class="rowFade" style="animation-delay:1.05s;"><text x="305" y="272" class="mono key">LINKEDIN</text><text x="415" y="272" class="mono sep">:</text><text x="432" y="272" class="mono val" fill="#D6FFD6">/in/somdeep-gorai-285ab238a</text></g>
+  <g class="rowFade" style="animation-delay:1.2s;"><text x="305" y="296" class="mono key">STATUS</text><text x="415" y="296" class="mono sep">:</text><text x="432" y="296" class="mono val" fill="#00FF41">LEARNING // BUILDING // EVOLVING</text></g>
+
+  <text x="305" y="320" class="mono" font-size="12" fill="#00FF41">root@matrix:~# _</text>
+  <rect x="415" y="309" width="8" height="13" class="cursor"/>
+</svg>

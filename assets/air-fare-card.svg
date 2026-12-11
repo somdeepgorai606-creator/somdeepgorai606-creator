@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="100%" height="120">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .pulse { animation: p 2s ease-in-out infinite; }
+    @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .scan { animation: s 3.2s linear infinite; }
+    @keyframes s { 0% { transform: translateX(-140px); } 100% { transform: translateX(460px); } }
+  </style>
+  <defs>
+    <clipPath id="c"><rect x="1" y="1" width="428" height="118" rx="6"/></clipPath>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect x="1" y="1" width="428" height="118" rx="6" fill="#000000"/>
+    <rect class="scan" x="0" y="1" width="120" height="118" fill="url(#g)"/>
+  </g>
+  <rect x="1" y="1" width="428" height="118" rx="6" fill="none" stroke="#00FF41" stroke-width="1.3"/>
+  <circle class="pulse" cx="22" cy="28" r="4.5" fill="#00FF41"/>
+  <text x="36" y="33" class="mono" font-size="16" font-weight="700" fill="#00FF41">Air-fare-price-index</text>
+  <text x="22" y="64" class="mono" font-size="12" fill="#B3FFB3">Public GitHub repository — Air fare price index</text>
+  <circle cx="22" cy="96" r="5" fill="#00FF41"/>
+  <text x="34" y="100" class="mono" font-size="12" fill="#B3FFB3">Repository</text>
+  <text x="408" y="100" text-anchor="end" class="mono" font-size="11" fill="#00FF41">[OPEN REPO -&gt;]</text>
+</svg>

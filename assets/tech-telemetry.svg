@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306" width="100%" height="306">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .lbl { font-size: 13px; font-weight: 700; fill: #00FF41; }
+    .sub { font-size: 11px; fill: #99E699; opacity: 0.85; }
+    .pct { font-size: 11px; font-weight: 700; fill: #00FF41; }
+    .pulse { animation: p 2.2s ease-in-out infinite; }
+    @keyframes p { 0%,100% { opacity:1; } 50% { opacity:0.3; } }
+  </style>
+  <rect x="2" y="2" width="896" height="302" rx="12" fill="#020702" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.4"/>
+  <circle class="pulse" cx="26" cy="28" r="4.5" fill="#00FF41"/>
+  <text x="40" y="32" class="mono" font-size="13" font-weight="700" fill="#00FF41">MODULE TELEMETRY // ACTIVE SKILL MATRIX</text>
+  <line x1="20" y1="46" x2="880" y2="46" stroke="#00FF41" stroke-opacity="0.28"/>
+  
+  <text x="32" y="74" class="mono lbl">PYTHON</text>
+  <text x="32" y="89" class="mono sub">AI / ML · Data Science · Scripting</text>
+  <rect x="355" y="63" width="340" height="14" rx="4" fill="#041504" stroke="#00FF41" stroke-opacity="0.35"/>
+  <rect x="355" y="63" width="110" height="14" rx="4" fill="#00FF41" fill-opacity="0.78">
+    <animate attributeName="x" values="355;585;355" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.5;0.95;0.5" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="720" y="61" width="145" height="18" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.5"/>
+  <text x="792" y="74" text-anchor="middle" class="mono pct">[ACTIVE]</text>
+  <text x="32" y="112" class="mono lbl">JAVA &amp; C</text>
+  <text x="32" y="127" class="mono sub">DSA · Core CS · Problem Solving</text>
+  <rect x="355" y="101" width="340" height="14" rx="4" fill="#041504" stroke="#00FF41" stroke-opacity="0.35"/>
+  <rect x="355" y="101" width="110" height="14" rx="4" fill="#00FF41" fill-opacity="0.78">
+    <animate attributeName="x" values="355;585;355" dur="3.4s" begin="0.35s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.5;0.95;0.5" dur="3.4s" begin="0.35s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="720" y="99" width="145" height="18" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.5"/>
+  <text x="792" y="112" text-anchor="middle" class="mono pct">[LEARNING]</text>
+  <text x="32" y="150" class="mono lbl">TS &amp; JS</text>
+  <text x="32" y="165" class="mono sub">Web Apps · Face Detection · Kiosk UI</text>
+  <rect x="355" y="139" width="340" height="14" rx="4" fill="#041504" stroke="#00FF41" stroke-opacity="0.35"/>
+  <rect x="355" y="139" width="110" height="14" rx="4" fill="#00FF41" fill-opacity="0.78">
+    <animate attributeName="x" values="355;585;355" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.5;0.95;0.5" dur="3.4s" begin="0.7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="720" y="137" width="145" height="18" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.5"/>
+  <text x="792" y="150" text-anchor="middle" class="mono pct">[BUILDING]</text>
+  <text x="32" y="188" class="mono lbl">HTML / CSS</text>
+  <text x="32" y="203" class="mono sub">Responsive UI · Interactive 3D Web</text>
+  <rect x="355" y="177" width="340" height="14" rx="4" fill="#041504" stroke="#00FF41" stroke-opacity="0.35"/>
+  <rect x="355" y="177" width="110" height="14" rx="4" fill="#00FF41" fill-opacity="0.78">
+    <animate attributeName="x" values="355;585;355" dur="3.4s" begin="1.05s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.5;0.95;0.5" dur="3.4s" begin="1.05s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="720" y="175" width="145" height="18" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.5"/>
+  <text x="792" y="188" text-anchor="middle" class="mono pct">[ACTIVE]</text>
+  <text x="32" y="226" class="mono lbl">MYSQL &amp; SQL</text>
+  <text x="32" y="241" class="mono sub">Relational Data · Queries &amp; Schemas</text>
+  <rect x="355" y="215" width="340" height="14" rx="4" fill="#041504" stroke="#00FF41" stroke-opacity="0.35"/>
+  <rect x="355" y="215" width="110" height="14" rx="4" fill="#00FF41" fill-opacity="0.78">
+    <animate attributeName="x" values="355;585;355" dur="3.4s" begin="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.5;0.95;0.5" dur="3.4s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="720" y="213" width="145" height="18" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.5"/>
+  <text x="792" y="226" text-anchor="middle" class="mono pct">[LEARNING]</text>
+  <text x="32" y="264" class="mono lbl">ML &amp; RAG</text>
+  <text x="32" y="279" class="mono sub">NumPy · Pandas · Scikit-Learn · AI</text>
+  <rect x="355" y="253" width="340" height="14" rx="4" fill="#041504" stroke="#00FF41" stroke-opacity="0.35"/>
+  <rect x="355" y="253" width="110" height="14" rx="4" fill="#00FF41" fill-opacity="0.78">
+    <animate attributeName="x" values="355;585;355" dur="3.4s" begin="1.75s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.5;0.95;0.5" dur="3.4s" begin="1.75s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="720" y="251" width="145" height="18" rx="4" fill="#003B00" stroke="#00FF41" stroke-opacity="0.5"/>
+  <text x="792" y="264" text-anchor="middle" class="mono pct">[EXPLORING]</text>
+</svg>

@@ -1,15 +1,15 @@
 <div align="center">
 
-<!-- MATRIX TERMINAL HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:000000,45:002b00,100:00ff41&text=SOMDEEP%20GORAI&fontColor=00ff41&fontSize=62&fontAlignY=45&desc=root@somdeepgorai606-creator:~%23%20./init_matrix.sh&descColor=b3ffb3&descAlignY=72&animation=fadeIn&stroke=00ff41&strokeWidth=1" width="100%" alt="Somdeep Gorai Matrix Banner"/>
+<!-- ANIMATED MATRIX RAIN HERO -->
+<img src="./assets/matrix-hero.svg" width="100%" alt="Somdeep Gorai Matrix Rain Hero"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=680&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%40+BCREC'29+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+Python+%7C+Java+%7C+C+%7C+TypeScript+%7C+JavaScript+%7C+DSA;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=720&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%40+BCREC'29+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+Python+%7C+Java+%7C+C+%7C+TypeScript+%7C+JavaScript+%7C+DSA;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
 
 <br/>
 
-<!-- MATRIX STATUS & SOCIAL UPLINKS -->
+<!-- SOCIAL UPLINKS -->
 <a href="https://www.linkedin.com/in/somdeep-gorai-285ab238a">
   <img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-CONNECT-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=002b00" alt="LinkedIn"/>
 </a>
@@ -21,44 +21,29 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=somdeepgorai606-creator&label=PROFILE+HITS&color=00FF41&style=for-the-badge&labelColor=000000" alt="Profile Views"/>
 
-</div>
+<br/><br/>
 
----
+<!-- 0x01 SYSTEM PROFILE -->
+<img src="./assets/header-01-profile.svg" width="100%" alt="0x01 System Profile Header"/>
 
-## `[0x01] // WHOAMI — SYSTEM PROFILE`
+<br/>
 
-```text
-root@somdeep:~# neofetch --matrix
-
-  ╔═════════════════════╗   somdeep@matrix-node
-  ║  01001101 01000001  ║   ──────────────────────────────────────────
-  ║  01010100 01010010  ║   Name      : Somdeep Gorai (Deep)
-  ║  01001001 01011000  ║   Handle    : @somdeepgorai606-creator
-  ║                     ║   Education : B.Tech CSE (BCREC@29)
-  ║   [ SYSTEM : ON ]   ║   Location  : Bankura, West Bengal, India
-  ║   [ ACCESS : OK ]   ║   Languages : Python · Java · C · TS · JS · SQL
-  ║                     ║   Focus     : DSA · Data Science · AI/ML · RAG
-  ║  01000011 01001111  ║   Gmail     : somdeepgorai606@gmail.com
-  ║  01000100 01000101  ║   LinkedIn  : /in/somdeep-gorai-285ab238a
-  ╚═════════════════════╝   Status    : LEARNING // BUILDING // EVOLVING
-```
-
----
-
-## `[0x02] // LOADED MODULES — LANGUAGES & TECH STACK`
-
-```bash
-root@matrix:~# ls -la /usr/bin/skills/
-```
-
-<div align="center">
-
-### Core Languages & Dev Tools
-<img src="https://skillicons.dev/icons?i=python,java,c,ts,js,html,css,mysql,git,github,vscode&theme=dark" alt="Languages and Tools"/>
+<img src="./assets/system-profile.svg" width="100%" alt="Animated Matrix Neofetch System Profile"/>
 
 <br/><br/>
 
-### Languages I Learn & Build With
+<!-- 0x02 LANGUAGES & TECH STACK -->
+<img src="./assets/header-02-stack.svg" width="100%" alt="0x02 Loaded Modules Header"/>
+
+<br/>
+
+<img src="./assets/tech-telemetry.svg" width="100%" alt="Animated Skill Telemetry Matrix"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,java,c,ts,js,html,css,mysql,git,github,vscode&theme=dark" alt="Languages and Tools"/>
+
+<br/><br/>
 
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
 ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=00FF41)
@@ -69,7 +54,6 @@ root@matrix:~# ls -la /usr/bin/skills/
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=00FF41)
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
 
-### AI / ML, Data & Tooling
 ![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=00FF41)
 ![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00FF41)
 ![scikit-learn](https://img.shields.io/badge/Scikit--Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=00FF41)
@@ -77,17 +61,12 @@ root@matrix:~# ls -la /usr/bin/skills/
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)
 ![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-000000?style=for-the-badge&logo=vsc&logoColor=00FF41)
 
-</div>
+<br/><br/>
 
----
+<!-- 0x03 GITHUB COMMITS & STATS -->
+<img src="./assets/header-03-commits.svg" width="100%" alt="0x03 Commit Telemetry Header"/>
 
-## `[0x03] // COMMIT TELEMETRY — GITHUB STATS & ACTIVITY`
-
-```bash
-root@matrix:~# git log --stat --all --graph
-```
-
-<div align="center">
+<br/>
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&count_private=true&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="GitHub Stats & Commits"/>
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&bg_color=000000&title_color=00ff41&text_color=b3ffb3&border_color=00ff41" alt="Top Languages"/>
@@ -98,20 +77,14 @@ root@matrix:~# git log --stat --all --graph
 
 <br/><br/>
 
-### Matrix Commit Heatmap
 <img src="https://ghchart.rshah.org/00ff41/somdeepgorai606-creator" width="100%" alt="GitHub Commit Heatmap"/>
 
-</div>
+<br/><br/>
 
----
+<!-- 0x04 GITHUB PROJECTS -->
+<img src="./assets/header-04-projects.svg" width="100%" alt="0x04 Deployed Repos Header"/>
 
-## `[0x04] // DEPLOYED REPOSITORIES — GITHUB PROJECTS`
-
-```bash
-root@matrix:~# ls -1 ~/github/projects/
-```
-
-<div align="center">
+<br/>
 
 <a href="https://github.com/somdeepgorai606-creator/Med-Drishti-kiosk">
   <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Med-Drishti-kiosk&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Med-Drishti-kiosk"/>
@@ -127,44 +100,40 @@ root@matrix:~# ls -1 ~/github/projects/
   <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Campus-Buddy&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Campus-Buddy"/>
 </a>
 
-</div>
+<br/>
 
-| Repository | Stack | Description | Link |
-| :--- | :--- | :--- | :--- |
-| **`Med-Drishti-kiosk`** | `TypeScript` | A platform for patient case taking software. | [Open Repo](https://github.com/somdeepgorai606-creator/Med-Drishti-kiosk) |
-| **`AI-FACE-DETECTION`** | `JavaScript` | AI intruder detector for unauthorised access. | [Open Repo](https://github.com/somdeepgorai606-creator/AI-FACE-DETECTION) |
-| **`Gesture-control-3d-design`** | `HTML` | Interactive 3D design with gesture control (`index.html`). | [Open Repo](https://github.com/somdeepgorai606-creator/Gesture-control-3d-design) |
-| **`Campus-Buddy`** | `HTML` · `CSS` · `JS` | Web application (`index.html`, `style.css`, `script.js`). | [Open Repo](https://github.com/somdeepgorai606-creator/Campus-Buddy) |
-| **`Air-fare-price-index`** | `TBD` | Air fare price index repository. | [Open Repo](https://github.com/somdeepgorai606-creator/Air-fare-price-index) |
+<a href="https://github.com/somdeepgorai606-creator/Air-fare-price-index">
+  <img width="48%" src="./assets/air-fare-card.svg" alt="Air-fare-price-index"/>
+</a>
 
----
+<br/><br/>
 
-## `[0x05] // ACTIVE DIRECTIVES`
-
-```diff
-+ [✓] Strengthen Data Structures & Algorithms (Java / Python / C)
-+ [>] Build Data Science & Machine Learning pipelines (NumPy, Pandas, Scikit-Learn)
-+ [>] Explore Artificial Intelligence & RAG Systems
-+ [>] Ship real-world open-source projects on GitHub
-```
-
----
-
-## `[0x06] // ESTABLISH SECURE CONNECTION`
-
-<div align="center">
-
-| Channel | Endpoint |
-| :--- | :--- |
-| **LinkedIn** | [`linkedin.com/in/somdeep-gorai-285ab238a`](https://www.linkedin.com/in/somdeep-gorai-285ab238a) |
-| **Gmail** | [`somdeepgorai606@gmail.com`](mailto:somdeepgorai606@gmail.com) |
-| **GitHub** | [`github.com/somdeepgorai606-creator`](https://github.com/somdeepgorai606-creator) |
+<!-- 0x05 ACTIVE DIRECTIVES -->
+<img src="./assets/header-05-directives.svg" width="100%" alt="0x05 Active Directives Header"/>
 
 <br/>
 
-**`[CONNECTION_ESTABLISHED] // THINK DEEP. BUILD SMART. FOLLOW THE WHITE RABBIT.`**
+<img src="./assets/directives.svg" width="100%" alt="Animated Active Directives Roadmap"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:000000,50:00ff41,100:000000" width="100%" alt="Matrix Footer Line"/>
+<br/><br/>
+
+<!-- 0x06 SECURE UPLINKS & FOOTER -->
+<img src="./assets/header-06-connect.svg" width="100%" alt="0x06 Secure Uplinks Header"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/somdeep-gorai-285ab238a">
+  <img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-Somdeep%20Gorai-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=002b00" alt="LinkedIn"/>
+</a>
+<a href="mailto:somdeepgorai606@gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-somdeepgorai606%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=002b00" alt="Gmail"/>
+</a>
+<a href="https://github.com/somdeepgorai606-creator">
+  <img src="https://img.shields.io/badge/GITHUB-%40somdeepgorai606--creator-000000?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=002b00" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<img src="./assets/matrix-footer.svg" width="100%" alt="Matrix Rain Footer"/>
 
 </div>
-
