@@ -1,92 +1,72 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=200&section=header&text=DEEP&fontSize=80&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=SYSTEM%20ONLINE%20%7C%20DEVELOPER%20MODE&descAlignY=60&descSize=15" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+Initializing+Deep's+Workspace...;%3E+Access+Granted;%3E+Computer+Science+Student;%3E+Exploring+AI+%7C+ML+%7C+Data+Science;%3E+Building+Ideas+Into+Code"/></div>---
+ <div align="center">
 
-🖥️ "root@deep:~# whoami"
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090b,50:172554,100:06b6d4&text=DEEP&fontColor=ffffff&fontSize=75&fontAlignY=50&animation=fadeIn&stroke=06b6d4&strokeWidth=1" width="100%"/>
 
-┌──(deep㉿github)-[~]
-└─$ whoami
+### COMPUTER SCIENCE STUDENT | ASPIRING AI/ML ENGINEER
 
-USER       : Deep
-EDUCATION  : B.Tech CSE
-ROLE       : Computer Science Student
-INTEREST   : AI / ML / DATA SCIENCE
-LANGUAGES  : Python, C
-MISSION    : Build. Learn. Innovate.
-STATUS     : ONLINE
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Code.;Exploring+Data+Science+%26+AI.;Learning+Machine+Learning.;Experimenting+with+RAG+Systems."/>
 
-⚡ "root@deep:~# cat about_me.py"
+</div>
 
+---
+
+## `01 / WHO AM I?`
+
+```python
 class Deep:
+    name = "Deep"
+    education = "B.Tech CSE"
+    interests = [
+        "Data Science",
+        "Machine Learning",
+        "Artificial Intelligence",
+        "RAG Systems"
+    ]
+    languages = ["Python", "C"]
 
-    def __init__(self):
-        self.name = "Deep"
-        self.education = "B.Tech CSE"
-        self.interests = [
-            "Data Science",
-            "Machine Learning",
-            "Artificial Intelligence",
-            "RAG Systems"
-        ]
-        self.languages = ["Python", "C"]
-        self.motto = "Learn. Build. Repeat."
+    motto = "Learn. Build. Improve."
+```
 
-    def execute(self):
-        print("Never stop learning!")
+## `02 / TECH STACK`
 
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,c,html,css,mysql,git,github,vscode&theme=dark"/>
+</div>
 
-developer = Deep()
-developer.execute()
+**Currently exploring:** NumPy · Pandas · Scikit-learn · Machine Learning · RAG
 
-💻 "root@deep:~# ls ./tech_stack"
+## `03 / GITHUB ANALYTICS`
 
-<div align="center"><img src="https://skillicons.dev/icons?i=python,c,html,css,mysql,git,github,vscode&theme=dark" /></div>[+] Python
-[+] C Programming
-[+] HTML & CSS
-[+] Git & GitHub
-[+] VS Code
-[*] Data Science - Exploring
-[*] Machine Learning - Exploring
-[*] RAG Systems - Exploring
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&theme=transparent&hide_border=true&title_color=22d3ee&icon_color=818cf8&text_color=cbd5e1"/>
 
-📊 "root@deep:~# ./github_stats.sh"
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&theme=transparent&hide_border=true&title_color=22d3ee&text_color=cbd5e1"/>
+</div>
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=ffffff" width="95%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&text_color=ffffff" /></div>📈 "root@deep:~# ./activity_monitor.sh"
+## `04 / CONTRIBUTION GRAPH`
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=somdeepgorai606-creator&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" /></div>📂 "root@deep:~# ls ./projects"
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=somdeepgorai606-creator&bg_color=09090b&color=22d3ee&line=818cf8&point=ffffff&area=true&hide_border=true" width="100%"/>
 
-PROJECTS/
-│
-├── MED-DRISHTI/
-├── Python-Projects/
-├── C-Programming/
-└── AI-ML-Projects/
+## `05 / CURRENT MISSION`
 
-🎯 "root@deep:~# cat current_mission.txt"
+- [ ] Master Python.
+- [ ] Strengthen Data Science fundamentals.
+- [ ] Build Machine Learning projects.
+- [ ] Explore RAG and AI applications.
+- [ ] Build real-world projects.
 
-[ACTIVE] Learning Python
-[ACTIVE] Practicing Data Structures
-[ACTIVE] Exploring Data Science
-[ACTIVE] Learning Machine Learning
+## `06 / FIND ME ON GITHUB`
 
-[UPCOMING] Building AI Applications
-[UPCOMING] Mastering RAG Systems
+<div align="center">
 
-SYSTEM STATUS: LEARNING IN PROGRESS...
+<a href="https://github.com/somdeepgorai606-creator">
+<img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-09090b?style=for-the-badge&logo=github&logoColor=22d3ee"/>
+</a>
 
-🌐 "root@deep:~# connect --with-deep"
+<br/><br/>
 
-<div align="center"><a href="https://github.com/somdeepgorai606-creator">
-<img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black&labelColor=000000" />
-</a><a href="https://www.linkedin.com/in/somdeep-gorai-285ab238a/">
-<img src="https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=000000" />
-</a><a href="mailto:somdeepgorai606@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=black&labelColor=000000" />
-</a><br/><br/>
+**THINK DEEP. BUILD SMART. KEEP EVOLVING.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=110&section=footer" width="100%"/>"ACCESS GRANTED // THANKS FOR VISITING"
-
-root@deep:~# echo "Keep learning. Keep building."
-Keep learning. Keep building.
-
-root@deep:~# exit
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:818cf8,50:22d3ee,100:09090b" width="100%"/>
 
 </div>
