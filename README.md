@@ -1,127 +1,67 @@
 <div align="center">
 
-<!-- ANIMATED MATRIX RAIN HERO -->
-<img src="./assets/matrix-hero.svg" width="100%" alt="Somdeep Gorai Matrix Rain Hero"/>
+<!-- HERO -->
+<img src="./assets/matrix-hero.svg" width="100%" alt="Somdeep Gorai Matrix Hero"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=850&color=00FF41&center=true&vCenter=true&width=640&lines=Wake+up%2C+Neo...+Somdeep+is+online.;C+%7C+Python+%7C+SQL+%7C+MySQL+%7C+HTML+%7C+Git+%7C+GitHub;Exploring+DSA%2C+Data+Science+%26+AI+%2F+ML." alt="Matrix Typing"/>
+
+<p>
+  <a href="https://www.linkedin.com/in/somdeep-gorai-285ab238a"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41" alt="LinkedIn"/></a>
+  <a href="mailto:somdeepgorai606@gmail.com"><img src="https://img.shields.io/badge/Gmail-somdeepgorai606%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=00FF41" alt="Gmail"/></a>
+  <a href="https://github.com/somdeepgorai606-creator"><img src="https://img.shields.io/badge/GitHub-%40somdeepgorai606--creator-000000?style=flat-square&logo=github&logoColor=00FF41" alt="GitHub"/></a>
+</p>
+
+<!-- WHOAMI -->
+<img src="./assets/system-profile.svg" width="100%" alt="Matrix Neofetch System Profile"/>
+
+<br/><br/>
+
+<!-- LANGUAGES & LOGOS -->
+`01 // LANGUAGES & TOOLS`
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=720&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+C+%7C+Python+%7C+SQL+%7C+MySQL+%7C+HTML+%7C+Git+%7C+GitHub;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
+<img src="https://skillicons.dev/icons?i=c,python,mysql,html,git,github&theme=dark" alt="Tech Icons"/>
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=00FF41" alt="C"/>
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FF41" alt="Python"/>
+  <img src="https://custom-icon-badges.demolab.com/badge/SQL-000000?style=flat-square&logo=database&logoColor=00FF41" alt="SQL"/>
+  <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=00FF41" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/HTML-000000?style=flat-square&logo=html5&logoColor=00FF41" alt="HTML"/>
+  <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=00FF41" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41" alt="GitHub"/>
+</p>
 
-<!-- SOCIAL UPLINKS -->
-<a href="https://www.linkedin.com/in/somdeep-gorai-285ab238a">
-  <img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-CONNECT-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=002b00" alt="LinkedIn"/>
-</a>
-<a href="mailto:somdeepgorai606@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-somdeepgorai606%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=002b00" alt="Gmail"/>
-</a>
-<a href="https://github.com/somdeepgorai606-creator">
-  <img src="https://img.shields.io/badge/GITHUB-somdeepgorai606--creator-000000?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=002b00" alt="GitHub"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=somdeepgorai606-creator&label=PROFILE+HITS&color=00FF41&style=for-the-badge&labelColor=000000" alt="Profile Views"/>
+<!-- COMMITS & STATS -->
+`02 // COMMITS & STATS`
 
-<br/><br/>
-
-<!-- 0x01 SYSTEM PROFILE -->
-<img src="./assets/header-01-profile.svg" width="100%" alt="0x01 System Profile Header"/>
-
-<br/>
-
-<img src="./assets/system-profile.svg" width="100%" alt="Animated Matrix Neofetch System Profile"/>
-
-<br/><br/>
-
-<!-- 0x02 LANGUAGES & TECH STACK -->
-<img src="./assets/header-02-stack.svg" width="100%" alt="0x02 Loaded Modules Header"/>
-
-<br/>
-
-<img src="./assets/tech-telemetry.svg" width="100%" alt="Animated Skill Telemetry Matrix"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=c,python,mysql,html,git,github&theme=dark" alt="Languages and Tools"/>
-
-<br/><br/>
-
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00FF41)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
-![SQL](https://custom-icon-badges.demolab.com/badge/SQL-000000?style=for-the-badge&logo=database&logoColor=00FF41)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00FF41)
-![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=00FF41)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF41)
-
-<br/><br/>
-
-<!-- 0x03 GITHUB COMMITS & STATS -->
-<img src="./assets/header-03-commits.svg" width="100%" alt="0x03 Commit Telemetry Header"/>
-
-<br/>
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&count_private=true&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="GitHub Stats & Commits"/>
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&bg_color=000000&title_color=00ff41&text_color=b3ffb3&border_color=00ff41" alt="Top Languages"/>
-
-<br/><br/>
+<p>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&count_private=true&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&bg_color=000000&title_color=00ff41&text_color=b3ffb3&border_color=00ff41" alt="Top Languages"/>
+</p>
 
 <img src="https://ghchart.rshah.org/00ff41/somdeepgorai606-creator" width="100%" alt="GitHub Commit Heatmap"/>
 
 <br/><br/>
 
-<!-- 0x04 GITHUB PROJECTS -->
-<img src="./assets/header-04-projects.svg" width="100%" alt="0x04 Deployed Repos Header"/>
+<!-- PROJECTS -->
+`03 // PROJECTS`
 
-<br/>
+<p>
+  <a href="https://github.com/somdeepgorai606-creator/Med-Drishti-kiosk"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Med-Drishti-kiosk&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Med-Drishti-kiosk"/></a>
+  <a href="https://github.com/somdeepgorai606-creator/AI-FACE-DETECTION"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=AI-FACE-DETECTION&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="AI-FACE-DETECTION"/></a>
+</p>
 
-<a href="https://github.com/somdeepgorai606-creator/Med-Drishti-kiosk">
-  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Med-Drishti-kiosk&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Med-Drishti-kiosk"/>
-</a>
-<a href="https://github.com/somdeepgorai606-creator/AI-FACE-DETECTION">
-  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=AI-FACE-DETECTION&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="AI-FACE-DETECTION"/>
-</a>
+<p>
+  <a href="https://github.com/somdeepgorai606-creator/Gesture-control-3d-design"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Gesture-control-3d-design&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Gesture-control-3d-design"/></a>
+  <a href="https://github.com/somdeepgorai606-creator/Campus-Buddy"><img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Campus-Buddy&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Campus-Buddy"/></a>
+</p>
 
-<a href="https://github.com/somdeepgorai606-creator/Gesture-control-3d-design">
-  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Gesture-control-3d-design&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Gesture-control-3d-design"/>
-</a>
-<a href="https://github.com/somdeepgorai606-creator/Campus-Buddy">
-  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Campus-Buddy&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Campus-Buddy"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/somdeepgorai606-creator/Air-fare-price-index">
-  <img width="48%" src="./assets/air-fare-card.svg" alt="Air-fare-price-index"/>
-</a>
+<a href="https://github.com/somdeepgorai606-creator/Air-fare-price-index"><img width="48%" src="./assets/air-fare-card.svg" alt="Air-fare-price-index"/></a>
 
 <br/><br/>
 
-<!-- 0x05 ACTIVE DIRECTIVES -->
-<img src="./assets/header-05-directives.svg" width="100%" alt="0x05 Active Directives Header"/>
-
-<br/>
-
-<img src="./assets/directives.svg" width="100%" alt="Animated Active Directives Roadmap"/>
-
-<br/><br/>
-
-<!-- 0x06 SECURE UPLINKS & FOOTER -->
-<img src="./assets/header-06-connect.svg" width="100%" alt="0x06 Secure Uplinks Header"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/somdeep-gorai-285ab238a">
-  <img src="https://custom-icon-badges.demolab.com/badge/LINKEDIN-Somdeep%20Gorai-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=002b00" alt="LinkedIn"/>
-</a>
-<a href="mailto:somdeepgorai606@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-somdeepgorai606%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=002b00" alt="Gmail"/>
-</a>
-<a href="https://github.com/somdeepgorai606-creator">
-  <img src="https://img.shields.io/badge/GITHUB-%40somdeepgorai606--creator-000000?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=002b00" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="./assets/matrix-footer.svg" width="100%" alt="Matrix Rain Footer"/>
+<img src="./assets/matrix-footer.svg" width="100%" alt="Matrix Footer"/>
 
 </div>
