@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=720&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%40+BCREC'29+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+C+%7C+Python+%7C+SQL+%7C+MySQL+%7C+HTML+%7C+Git+%7C+GitHub;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=850&color=00FF41&center=true&vCenter=true&width=720&lines=%5BSYSTEM%5D+Wake+up%2C+Neo...+Somdeep+is+online.;%5BROLE%5D+B.Tech+CSE+Student+%7C+AI+%26+ML+Explorer;%5BSTACK%5D+C+%7C+Python+%7C+SQL+%7C+MySQL+%7C+HTML+%7C+Git+%7C+GitHub;%5BMISSION%5D+Building+Intelligent+Systems+%26+Real-World+Code." alt="Matrix Typing Animation"/>
 
 <br/>
 

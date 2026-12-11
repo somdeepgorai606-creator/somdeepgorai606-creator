@@ -140,8 +140,8 @@
   <text x="450" y="136" text-anchor="middle" class="glitch">SOMDEEP GORAI</text>
   <text x="450" y="136" text-anchor="middle" class="title" filter="url(#glow)">SOMDEEP GORAI</text>
 
-  <text x="438" y="176" text-anchor="middle" class="sub">[ B.TECH CSE @ BCREC'29  //  AI &amp; ML  //  DATA SCIENCE  //  DSA ]</text>
-  <rect x="742" y="164" width="9" height="15" class="cursor"/>
+  <text x="442" y="176" text-anchor="middle" class="sub">[ B.TECH CSE  //  AI &amp; ML  //  DATA SCIENCE  //  DSA ]</text>
+  <rect x="694" y="164" width="9" height="15" class="cursor"/>
 
   <rect class="borderPulse" x="2" y="2" width="896" height="256" rx="12" fill="none" stroke="#00FF41" stroke-width="1.8"/>
 </svg>
