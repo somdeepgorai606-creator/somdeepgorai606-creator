@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="100%" height="236">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111113"/>
+      <stop offset="100%" stop-color="#1c1813"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .key { font-size: 12px; font-weight: 700; fill: #f59e0b; }
+    .sep { font-size: 12px; fill: #57534e; }
+    .val { font-size: 12px; }
+    .spin { transform-origin: 122px 118px; animation: rot 16s linear infinite; }
+    @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  </style>
+  <rect x="2" y="2" width="896" height="232" rx="12" fill="url(#bg)" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.3"/>
+  <rect x="22" y="24" width="200" height="188" rx="10" fill="#0c0c0d" stroke="#f59e0b" stroke-opacity="0.25"/>
+  <rect class="spin" x="72" y="68" width="100" height="100" rx="16" fill="none" stroke="url(#gold)" stroke-width="1.4" stroke-dasharray="12 8"/>
+  <circle cx="122" cy="118" r="38" fill="#181511" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="122" y="115" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#fef3c7">DEEP LEARNING</text>
+  <text x="122" y="130" text-anchor="middle" class="mono" font-size="9" fill="#f59e0b">CSE · AI/ML</text>
+
+  <text x="255" y="44" class="mono" font-size="13.5" font-weight="700" fill="url(#gold)">ABOUT // SOMDEEP GORAI</text>
+  <line x1="255" y1="53" x2="870" y2="53" stroke="#f59e0b" stroke-opacity="0.22"/>
+  <text x="255" y="74" class="mono key">Name</text><text x="342" y="74" class="mono sep">|</text><text x="358" y="74" class="mono val" fill="#f5f5f4">Somdeep Gorai (Deep)</text>
+  <text x="255" y="96" class="mono key">Handle</text><text x="342" y="96" class="mono sep">|</text><text x="358" y="96" class="mono val" fill="#f5f5f4">@somdeepgorai606-creator</text>
+  <text x="255" y="118" class="mono key">Learning</text><text x="342" y="118" class="mono sep">|</text><text x="358" y="118" class="mono val" fill="#f5f5f4">C · Python · SQL · MySQL · HTML · Git · GitHub</text>
+  <text x="255" y="140" class="mono key">Focus</text><text x="342" y="140" class="mono sep">|</text><text x="358" y="140" class="mono val" fill="#f5f5f4">DSA · Data Science · AI &amp; ML</text>
+  <text x="255" y="162" class="mono key">Gmail</text><text x="342" y="162" class="mono sep">|</text><text x="358" y="162" class="mono val" fill="#f5f5f4">somdeepgorai606@gmail.com</text>
+  <text x="255" y="184" class="mono key">LinkedIn</text><text x="342" y="184" class="mono sep">|</text><text x="358" y="184" class="mono val" fill="#f5f5f4">/in/somdeep-gorai-285ab238a</text>
+  <text x="255" y="206" class="mono key">Status</text><text x="342" y="206" class="mono sep">|</text><text x="358" y="206" class="mono val" fill="#fbbf24">Learning · Building · Evolving</text>
+</svg>
