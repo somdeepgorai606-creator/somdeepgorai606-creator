@@ -99,8 +99,8 @@ root@matrix:~# git log --stat --all --graph
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&count_private=true&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="GitHub Stats & Commits"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&bg_color=000000&title_color=00ff41&text_color=b3ffb3&border_color=00ff41" alt="Top Languages"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=somdeepgorai606-creator&show_icons=true&count_private=true&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="GitHub Stats & Commits"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=somdeepgorai606-creator&layout=compact&bg_color=000000&title_color=00ff41&text_color=b3ffb3&border_color=00ff41" alt="Top Languages"/>
 
 <br/>
 
@@ -108,7 +108,8 @@ root@matrix:~# git log --stat --all --graph
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=somdeepgorai606-creator&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&area_color=003b00&border_color=00ff41" width="100%" alt="GitHub Commit Activity Graph"/>
+### Matrix Commit Heatmap
+<img src="https://ghchart.rshah.org/00ff41/somdeepgorai606-creator" width="100%" alt="GitHub Commit Heatmap"/>
 
 </div>
 
@@ -123,17 +124,17 @@ root@matrix:~# ls -1 ~/github/projects/
 <div align="center">
 
 <a href="https://github.com/somdeepgorai606-creator/Med-Drishti-kiosk">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Med-Drishti-kiosk&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Med-Drishti-kiosk"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Med-Drishti-kiosk&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Med-Drishti-kiosk"/>
 </a>
 <a href="https://github.com/somdeepgorai606-creator/AI-FACE-DETECTION">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=AI-FACE-DETECTION&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="AI-FACE-DETECTION"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=AI-FACE-DETECTION&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="AI-FACE-DETECTION"/>
 </a>
 
 <a href="https://github.com/somdeepgorai606-creator/Gesture-control-3d-design">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Gesture-control-3d-design&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Gesture-control-3d-design"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Gesture-control-3d-design&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Gesture-control-3d-design"/>
 </a>
 <a href="https://github.com/somdeepgorai606-creator/Campus-Buddy">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Campus-Buddy&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Campus-Buddy"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=somdeepgorai606-creator&repo=Campus-Buddy&bg_color=000000&title_color=00ff41&text_color=b3ffb3&icon_color=00ff41&border_color=00ff41" alt="Campus-Buddy"/>
 </a>
 
 </div>
