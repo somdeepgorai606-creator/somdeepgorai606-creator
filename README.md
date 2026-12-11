@@ -27,30 +27,20 @@
 
 ## `[0x01] // WHOAMI — SYSTEM PROFILE`
 
-```bash
-root@matrix:~# cat /etc/somdeep/identity.json
-```
+```text
+root@somdeep:~# neofetch --matrix
 
-```json
-{
-  "name": "Somdeep Gorai",
-  "alias": "Deep",
-  "handle": "somdeepgorai606-creator",
-  "education": "B.Tech in Computer Science & Engineering (BCREC@29)",
-  "location": "Bankura, West Bengal, India",
-  "focus": [
-    "Data Structures & Algorithms (DSA)",
-    "Data Science & Machine Learning",
-    "Artificial Intelligence & RAG Systems",
-    "Full-Stack & Interactive Web Development"
-  ],
-  "comms": {
-    "gmail": "somdeepgorai606@gmail.com",
-    "linkedin": "linkedin.com/in/somdeep-gorai-285ab238a",
-    "github": "github.com/somdeepgorai606-creator"
-  },
-  "status": "LEARNING // BUILDING // EVOLVING"
-}
+  ╔═════════════════════╗   somdeep@matrix-node
+  ║  01001101 01000001  ║   ──────────────────────────────────────────
+  ║  01010100 01010010  ║   Name      : Somdeep Gorai (Deep)
+  ║  01001001 01011000  ║   Handle    : @somdeepgorai606-creator
+  ║                     ║   Education : B.Tech CSE (BCREC@29)
+  ║   [ SYSTEM : ON ]   ║   Location  : Bankura, West Bengal, India
+  ║   [ ACCESS : OK ]   ║   Languages : Python · Java · C · TS · JS · SQL
+  ║                     ║   Focus     : DSA · Data Science · AI/ML · RAG
+  ║  01000011 01001111  ║   Gmail     : somdeepgorai606@gmail.com
+  ║  01000100 01000101  ║   LinkedIn  : /in/somdeep-gorai-285ab238a
+  ╚═════════════════════╝   Status    : LEARNING // BUILDING // EVOLVING
 ```
 
 ---
